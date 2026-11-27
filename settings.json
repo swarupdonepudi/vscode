@@ -44,5 +44,7 @@
     "editor.accessibilitySupport": "off",
     "explorer.confirmPasteNative": false,
     "search.followSymlinks": false,
-    "npm.autoDetect": "off"
+    "npm.autoDetect": "off",
+    "terminal.integrated.mouseWheelScrollSensitivity": 3,
+    "terminal.integrated.gpuAcceleration": "off"
 }
